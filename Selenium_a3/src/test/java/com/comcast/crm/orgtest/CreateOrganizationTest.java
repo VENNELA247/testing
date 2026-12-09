@@ -50,6 +50,32 @@ public class CreateOrganizationTest extends BaseClass{
 	}
 	
 	
+	@Test (groups = "RegressionTest")
+	public void createOrgWithPhoneNumberTest() throws Throwable {
+
+
+		String orgName = eu.getDataFromExcel("org", 7, 2) + ju.getRandomNumber();
+		String PhoneNumber = eu.getDataFromExcel("org", 7, 3);
+
+
+		Home_Page hp = new Home_Page(driver);
+		hp.getOrg().click();
+
+
+		OrganisationPage cnp = new OrganisationPage(driver);
+		cnp.getCreatenewOrgBtn().click();
+
+		CreatingNewORganizationPage cnop = new CreatingNewORganizationPage(driver);
+		cnop.createOrg(orgName, PhoneNumber);
+
+
+		OrganizationInfoPage oip = new OrganizationInfoPage(driver);
+		String actPhoneNumber = oip.getPhoneInfo().getText();
+		Assert.assertEquals(actPhoneNumber, PhoneNumber);
+
+	
+	}
+	
 	
 	
 }

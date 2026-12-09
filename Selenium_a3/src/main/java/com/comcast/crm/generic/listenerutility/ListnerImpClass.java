@@ -40,7 +40,7 @@ public class ListnerImpClass implements ITestListener, ISuiteListener {
 		
 		report.setSystemInfo("OS", "Windows 11"); 
 		report.setSystemInfo("BROWSER", "CHROME-100"); 
-		)
+		
 	}
 
 	@Override

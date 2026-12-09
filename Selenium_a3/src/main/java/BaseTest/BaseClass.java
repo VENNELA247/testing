@@ -22,7 +22,7 @@ import POM_Page.LoginPage;
 
 
 public class BaseClass {
-
+ 
     public FileUtility fu = new FileUtility();
     public ExcelUtility eu = new ExcelUtility();
     public JavaUtility ju = new JavaUtility();
