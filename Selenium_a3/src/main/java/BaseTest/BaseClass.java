@@ -117,12 +117,16 @@ public class BaseClass {
     public void configBC() throws Throwable {
         System.out.println("==Launch the Browser==");
         String BROWSER = System.getProperty("browser", fu.getDataFromPropertyFile("browser")).trim();
-
         if (BROWSER.equalsIgnoreCase("chrome")) {
             ChromeOptions options = new ChromeOptions();
             options.addArguments("--window-size=1920,1080");
+            options.addArguments("--disable-gpu");
+            options.addArguments("--no-sandbox");
+            options.addArguments("--disable-dev-shm-usage");
+            options.addArguments("--remote-allow-origins=*");
             options.addArguments("--disable-notifications");
             driver = new ChromeDriver(options);
+        
         } else if (BROWSER.equalsIgnoreCase("firefox")) {
             FirefoxOptions options = new FirefoxOptions();
             options.addArguments("--width=1920", "--height=1080");
