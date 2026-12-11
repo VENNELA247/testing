@@ -65,9 +65,9 @@ package POM_Page;
 	        saveBtn.click();
 	    }
 
-	    public void createOrgWithPhone(String orgName, String phone) {
+	    public void createOrgWithPhone(String orgName, String PhoneNumber) {
 	        orgNameEdt.sendKeys(orgName);
-	        phoneEdt.sendKeys(phone);
+	        phoneEdt.sendKeys(PhoneNumber);
 	        saveBtn.click();
 	    }
 	}

@@ -66,7 +66,7 @@ public class CreateOrganizationTest extends BaseClass{
 		cnp.getCreatenewOrgBtn().click();
 
 		CreatingNewORganizationPage cnop = new CreatingNewORganizationPage(driver);
-		cnop.createOrg(orgName, PhoneNumber);
+		cnop.createOrgWithPhone(orgName, PhoneNumber);
 
 
 		OrganizationInfoPage oip = new OrganizationInfoPage(driver);
