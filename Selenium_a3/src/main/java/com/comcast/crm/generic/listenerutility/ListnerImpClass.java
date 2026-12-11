@@ -92,6 +92,7 @@ public class ListnerImpClass implements ITestListener, ISuiteListener {
 	@Override
 	public void onTestFailedButWithinSuccessPercentage(ITestResult result) {
 		
+		
 	}
 
 	@Override

@@ -1,44 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="2" total="3" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-11T12:32:09 IST" name="Default suite" finished-at="2026-12-11T12:32:52 IST" duration-ms="43327">
+  <suite started-at="2026-12-11T13:25:30 IST" name="Default suite" finished-at="2026-12-11T13:25:30 IST" duration-ms="39">
     <groups>
-      <group name="RegressionTest">
-        <method signature="CreateOrganizationTest.createOrgWithPhoneNumberTest()[pri:0, instance:com.comcast.crm.orgtest.CreateOrganizationTest@1622f1b]" name="createOrgWithPhoneNumberTest" class="com.comcast.crm.orgtest.CreateOrganizationTest"/>
-      </group> <!-- RegressionTest -->
     </groups>
-    <test started-at="2026-12-11T12:32:09 IST" name="Default test" finished-at="2026-12-11T12:32:52 IST" duration-ms="43327">
-      <class name="com.comcast.crm.orgtest.CreateOrganizationTest">
-        <test-method is-config="true" signature="configBS()[pri:0, instance:com.comcast.crm.orgtest.CreateOrganizationTest@1622f1b]" started-at="2026-12-11T12:32:09 IST" name="configBS" finished-at="2026-12-11T12:32:09 IST" duration-ms="536" status="PASS">
+    <test started-at="2026-12-11T13:25:30 IST" name="Default test" finished-at="2026-12-11T13:25:30 IST" duration-ms="39">
+      <class name="Data_Driven_Testing.Cmdline_Test">
+        <test-method signature="Cmdline_Test()[pri:0, instance:Data_Driven_Testing.Cmdline_Test@670002]" started-at="2026-12-11T13:25:30 IST" name="Cmdline_Test" finished-at="2026-12-11T13:25:30 IST" duration-ms="10" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- configBS -->
-        <test-method is-config="true" signature="configBC()[pri:0, instance:com.comcast.crm.orgtest.CreateOrganizationTest@1622f1b]" started-at="2026-12-11T12:32:09 IST" name="configBC" finished-at="2026-12-11T12:32:41 IST" duration-ms="31730" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- configBC -->
-        <test-method is-config="true" signature="configBM()[pri:0, instance:com.comcast.crm.orgtest.CreateOrganizationTest@1622f1b]" started-at="2026-12-11T12:32:41 IST" name="configBM" finished-at="2026-12-11T12:32:45 IST" duration-ms="4582" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- configBM -->
-        <test-method signature="createOrgWithPhoneNumberTest()[pri:0, instance:com.comcast.crm.orgtest.CreateOrganizationTest@1622f1b]" started-at="2026-12-11T12:32:45 IST" name="createOrgWithPhoneNumberTest" finished-at="2026-12-11T12:32:51 IST" duration-ms="5478" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- createOrgWithPhoneNumberTest -->
-        <test-method is-config="true" signature="configAM()[pri:0, instance:com.comcast.crm.orgtest.CreateOrganizationTest@1622f1b]" started-at="2026-12-11T12:32:51 IST" name="configAM" finished-at="2026-12-11T12:32:52 IST" duration-ms="860" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- configAM -->
-        <test-method is-config="true" signature="configAC()[pri:0, instance:com.comcast.crm.orgtest.CreateOrganizationTest@1622f1b]" started-at="2026-12-11T12:32:52 IST" name="configAC" finished-at="2026-12-11T12:32:52 IST" duration-ms="631" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- configAC -->
-        <test-method is-config="true" signature="configAS()[pri:0, instance:com.comcast.crm.orgtest.CreateOrganizationTest@1622f1b]" started-at="2026-12-11T12:32:52 IST" name="configAS" finished-at="2026-12-11T12:32:52 IST" duration-ms="4" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- configAS -->
-      </class> <!-- com.comcast.crm.orgtest.CreateOrganizationTest -->
+        </test-method> <!-- Cmdline_Test -->
+      </class> <!-- Data_Driven_Testing.Cmdline_Test -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

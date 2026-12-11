@@ -7,7 +7,7 @@ public class Cmdline_Test {
 	@Test
 	
 
-	public void Cmdline_Test() {
+	public void CmdlineTest() {
 		// TODO Auto-generated method stub
 		String BROWSER = System.getProperty("browser");
 		String URL = System.getProperty("url");
