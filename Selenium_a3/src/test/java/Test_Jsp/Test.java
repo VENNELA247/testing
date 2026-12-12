@@ -14,7 +14,7 @@ public class Test{
 		driver.manage().window().maximize();
 		driver.findElement(By.id("name")).sendKeys("vennela");
 		driver.findElement(By.id("email")).sendKeys("vennela@gmail.com");
-		driver.findElement(By.id("phone")).sendKeys("8247076529");
+		driver.findElement(By.id("phone")).sendKeys("8247076713");
 		driver.findElement(By.id("textarea")).sendKeys("hyderabad");
 		driver.findElement(By.id("female")).click();
 		driver.findElement(By.id("monday")).click();

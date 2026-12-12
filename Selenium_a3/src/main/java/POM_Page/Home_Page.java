@@ -1,10 +1,16 @@
 package POM_Page;
 
+import java.time.Duration;
+import org.openqa.selenium.Alert;
+import org.openqa.selenium.NoAlertPresentException;
+import org.openqa.selenium.TimeoutException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 
 public class Home_Page {
 	@FindBy(xpath="//a[@href='index.php?module=Calendar&action=index']")
@@ -46,13 +52,28 @@ public class Home_Page {
 	public WebElement getsign() {
 		return sign;
 	}
-	
-	public void logout() {
-		Actions act = new Actions(driver);
-		act.moveToElement(flink).perform();
-		sign.click();
+
+	public void dismissAlertIfPresent(long timeoutSeconds) {
+		try {
+			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeoutSeconds));
+			Alert alert = wait.until(ExpectedConditions.alertIsPresent());
+			System.out.println("Dismissing unexpected alert before logout: " + alert.getText());
+			alert.accept();
+		} catch (NoAlertPresentException | TimeoutException ignored) {
+			// No alert open
+		}
 	}
 	
+	public void logout() {
+		dismissAlertIfPresent(2);
 
+		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+		wait.until(ExpectedConditions.visibilityOf(flink));
+
+		Actions act = new Actions(driver);
+		act.moveToElement(flink).perform();
+
+		wait.until(ExpectedConditions.elementToBeClickable(sign));
+		sign.click();
+	}
 }
-

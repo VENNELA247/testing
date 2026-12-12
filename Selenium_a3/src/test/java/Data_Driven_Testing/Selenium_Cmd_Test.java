@@ -80,7 +80,6 @@ public class Selenium_Cmd_Test {
 		  driver.findElement(By.xpath("//input[@title='Save [Alt+S]']")).click();
 		  
 		  
-		  
 		  //logut the application
 		
 		  WebElement ele = (driver.findElement(By.xpath("//img[@src='themes/softed/images/user.PNG']")));
