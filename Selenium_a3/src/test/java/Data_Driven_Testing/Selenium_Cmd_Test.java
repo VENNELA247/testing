@@ -10,7 +10,6 @@ import org.apache.poi.ss.usermodel.Row;
 import org.apache.poi.ss.usermodel.Sheet;
 import org.apache.poi.ss.usermodel.Workbook;
 import org.apache.poi.ss.usermodel.WorkbookFactory;
-import org.openqa.selenium.Alert;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -71,13 +70,6 @@ public class Selenium_Cmd_Test {
 		driver.findElement(By.xpath("//img[@src='themes/softed/images/btnL3Add.gif']")).click();
 		driver.findElement(By.name("accountname")).sendKeys(orgName);
 		driver.findElement(By.xpath("//input[@title='Save [Alt+S]']")).click();
-
-		// Accept alert if an organization with that name already exists
-		WebDriverWait alertWait = new WebDriverWait(driver, Duration.ofSeconds(2));
-		Alert alert = alertWait.until(ExpectedConditions.alertIsPresent());
-		if (alert != null) {
-			alert.accept();
-		}
 
 		// Logout of the application
 		WebElement ele = driver.findElement(By.xpath("//img[@src='themes/softed/images/user.PNG']"));
