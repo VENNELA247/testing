@@ -2,16 +2,23 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-11T13:25:30 IST" name="Default suite" finished-at="2026-12-11T13:25:30 IST" duration-ms="39">
+  <suite started-at="2026-12-12T13:26:48 IST" name="Suite" finished-at="2026-12-12T13:26:48 IST" duration-ms="62">
     <groups>
     </groups>
-    <test started-at="2026-12-11T13:25:30 IST" name="Default test" finished-at="2026-12-11T13:25:30 IST" duration-ms="39">
-      <class name="Data_Driven_Testing.Cmdline_Test">
-        <test-method signature="Cmdline_Test()[pri:0, instance:Data_Driven_Testing.Cmdline_Test@670002]" started-at="2026-12-11T13:25:30 IST" name="Cmdline_Test" finished-at="2026-12-11T13:25:30 IST" duration-ms="10" status="PASS">
+    <test started-at="2026-12-12T13:26:48 IST" name="Test" finished-at="2026-12-12T13:26:48 IST" duration-ms="62">
+      <class name="Data_Driven_Testing.Xml_Test">
+        <test-method signature="ReadTheData(org.testng.xml.XmlTest)[pri:0, instance:Data_Driven_Testing.Xml_Test@1e802ef9]" started-at="2026-12-12T13:26:48 IST" name="ReadTheData" finished-at="2026-12-12T13:26:48 IST" duration-ms="11" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.xml.XmlTest@9f2c8f49]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- Cmdline_Test -->
-      </class> <!-- Data_Driven_Testing.Cmdline_Test -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+        </test-method> <!-- ReadTheData -->
+      </class> <!-- Data_Driven_Testing.Xml_Test -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
 </testng-results>
